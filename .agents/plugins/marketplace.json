@@ -3499,7 +3499,7 @@
       "description": "Command-line orchestrator for coding agents that creates a dedicated branch/worktree per task, delegates to Pi and Codex subagents, and enforces typed task, validation, merge, and release-readiness boundaries with receipt-backed repository changes."
     },
     {
-      "name": "zagrosi-forge",
+      "name": "nicodeen",
       "displayName": "Zagrosi Forge",
       "source": {
         "source": "local",
